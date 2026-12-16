@@ -1,0 +1,9 @@
+id_empleado,nombre_completo,departamento,fecha_ingreso,salario,email,edad,vehiculo_asignado
+1001,Carlos Ruiz,Ventas,2021-03-15,45000.0,Cruiz@Empresa.Com,34.0,Toyota Corolla
+1002,Ana Gomez,Tecnologia,2022-08-10,52000.0,Agomez@Empresa.Com,28.0,No asignado
+1003,Luis Fernandez,Recursos Humanos,2020-05-12,48000.5,Lfernandez@Empresa.Com,32.0,Honda Civic
+1004,Marta Lopez,Ventas,2023-11-20,,Marta.L@Empresa,41.0,Nissan Sentra
+1005,Jorge Perez,Tecnologia,2019-01-15,60000.0,Jperez_Empresa.Com,32.0,Ford Focus
+1006,Elena Martinez,Marketing,2022-03-15,50000.0,Emartinez@Empresa.Com,32.0,No asignado
+1007,Sofia Castro,Tecnologia,2023-01-05,55000.0,Scastro@Empresa.Com,32.0,Chevrolet Spark
+1008,Pedro Ramirez,Ventas,,47500.0,Pramirez@Empresa.Com,30.0,Toyota Corolla
